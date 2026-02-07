@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Foodie Spot - Best Burgers in Islamabad</title>
+    <meta name="description"
+        content="Order delicious burgers, rolls, shawarma and wings from The Foodie Spot. Fast delivery in Islamabad.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/923705546315?text=Hi!%20I%20want%20to%20place%20an%20order" class="whatsapp-float"
+        target="_blank" aria-label="Order on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <div class="logo">
+                    <span class="burger-icon">🍔</span>
+                    <span class="brand-name">The Foodie Spot</span>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#deals" class="nav-link">Deals</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="https://wa.me/923705546315?text=Hi!%20I%20want%20to%20place%20an%20order" class="nav-btn"
+                        target="_blank">
+                        <i class="fab fa-whatsapp"></i> Order Now
+                    </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <img src="images/hero-1.jpg" alt="Delicious Burgers" class="hero-bg">
+            </div>
+        </div>
+        <div class="hero-content">
+            <span class="hero-badge">Islamabad's Favorite</span>
+            <h1 class="hero-title">The Foodie Spot</h1>
+            <p class="hero-subtitle">Crafting Delicious Moments, One Bite at a Time</p>
+            <div class="hero-buttons">
+                <a href="#deals" class="btn btn-primary">
+                    <i class="fas fa-fire"></i> View Deals
+                </a>
+                <a href="https://wa.me/923705546315?text=Hi!%20I%20want%20to%20place%20an%20order"
+                    class="btn btn-secondary" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">250+</span>
+                    <span class="stat-label">Happy Customers</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">4.9</span>
+                    <span class="stat-label">Rating</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">30min</span>
+                    <span class="stat-label">Avg Delivery</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Menu</span>
+                <h2 class="section-title">Delicious Food Menu</h2>
+                <p class="section-subtitle">Choose from our wide variety of mouth-watering items</p>
+            </div>
+
+            <!-- Burgers -->
+            <div class="menu-category">
+                <div class="category-header">
+                    <h3 class="category-title"><i class="fas fa-burger"></i> Burger's</h3>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/chicken-patty-burger.jpg" alt="Chicken Patty Burger">
+                            <div class="menu-badge">Popular</div>
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Chicken Patty Burger</h4>
+                            <p class="menu-desc">Juicy chicken patty with fresh veggies</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 250</span>
+                                <button class="order-btn" onclick="orderItem('Chicken Patty Burger', '250')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/chicken-cheese-burger.jpg" alt="Chicken Cheese Patty Burger">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Chicken Cheese Patty Burger</h4>
+                            <p class="menu-desc">With melted cheese goodness</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 300</span>
+                                <button class="order-btn" onclick="orderItem('Chicken Cheese Patty Burger', '300')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/zinger-burger.jpg" alt="Zinger Burger">
+                            <div class="menu-badge hot">Hot</div>
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Zinger Burger</h4>
+                            <p class="menu-desc">Crispy zinger with special sauce</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 450</span>
+                                <button class="order-btn" onclick="orderItem('Zinger Burger', '450')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/zinger-cheese-burger.jpg" alt="Zinger Cheese Burger">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Zinger Cheese Burger</h4>
+                            <p class="menu-desc">Zinger with extra cheese</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 500</span>
+                                <button class="order-btn" onclick="orderItem('Zinger Cheese Burger', '500')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/mighty-burger.jpg" alt="Mighty Burger">
+                            <div class="menu-badge">Bestseller</div>
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Mighty Burger</h4>
+                            <p class="menu-desc">Double patty power packed burger</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 600</span>
+                                <button class="order-btn" onclick="orderItem('Mighty Burger', '600')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/double-dacker.jpg" alt="Double Dacker Burger">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Double Dacker Burger</h4>
+                            <p class="menu-desc">Ultimate double layer satisfaction</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 650</span>
+                                <button class="order-btn" onclick="orderItem('Double Dacker Burger', '650')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Beef Smash Burgers -->
+            <div class="menu-category">
+                <div class="category-header">
+                    <h3 class="category-title"><i class="fas fa-fire-flame-curved"></i> Beef Smash Burger</h3>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/foodie-smash.jpg" alt="Foodie Smash">
+                            <div class="menu-badge signature">Signature</div>
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Foodie Smash <span class="size-badge">Single</span></h4>
+                            <p class="menu-desc">Our signature smashed beef patty</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 500</span>
+                                <button class="order-btn" onclick="orderItem('Foodie Smash Single', '500')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/onion-smash.jpg" alt="Onion Smash">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Onion Smash <span class="size-badge">Single</span></h4>
+                            <p class="menu-desc">Caramelized onions perfection</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 500</span>
+                                <button class="order-btn" onclick="orderItem('Onion Smash Single', '500')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/jalapeno-smash.jpg" alt="Jalapeno Smash">
+                            <div class="menu-badge hot">Spicy</div>
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Jalapeno Smash <span class="size-badge">Single</span></h4>
+                            <p class="menu-desc">Spicy jalapenos for heat lovers</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 500</span>
+                                <button class="order-btn" onclick="orderItem('Jalapeno Smash Single', '500')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/mushroom-smash.jpg" alt="Mushroom Smash">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Mushroom Smash <span class="size-badge">Single</span></h4>
+                            <p class="menu-desc">Savory mushrooms delight</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 500</span>
+                                <button class="order-btn" onclick="orderItem('Mushroom Smash Single', '500')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/beef-smash-double.jpg" alt="Beef Smash Double">
+                            <div class="menu-badge">Popular</div>
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Beef Smash <span class="size-badge double">Double</span></h4>
+                            <p class="menu-desc">Double the beef, double the flavor</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 750</span>
+                                <button class="order-btn" onclick="orderItem('Beef Smash Double', '750')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/beef-smash-triple.jpg" alt="Beef Smash Triple">
+                            <div class="menu-badge signature">Monster</div>
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Beef Smash <span class="size-badge triple">Triple</span></h4>
+                            <p class="menu-desc">Ultimate triple beef experience</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 1000</span>
+                                <button class="order-btn" onclick="orderItem('Beef Smash Triple', '1000')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Roll Paratha -->
+            <div class="menu-category">
+                <div class="category-header">
+                    <h3 class="category-title"><i class="fas fa-bread-slice"></i> Roll Paratha</h3>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/chicken-roll.jpg" alt="Chicken Roll Paratha">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Chicken Roll Paratha</h4>
+                            <p class="menu-desc">Tender chicken in crispy paratha</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 300</span>
+                                <button class="order-btn" onclick="orderItem('Chicken Roll Paratha', '300')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/chicken-cheese-roll.jpg" alt="Chicken Cheese Roll">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Chicken Cheese Roll Paratha</h4>
+                            <p class="menu-desc">Cheesy chicken roll delight</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 330</span>
+                                <button class="order-btn" onclick="orderItem('Chicken Cheese Roll Paratha', '330')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/zinger-roll.jpg" alt="Zinger Roll">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Zinger Roll Paratha</h4>
+                            <p class="menu-desc">Crispy zinger wrapped perfectly</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 400</span>
+                                <button class="order-btn" onclick="orderItem('Zinger Roll Paratha', '400')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/zinger-cheese-roll.jpg" alt="Zinger Cheese Roll">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Zinger Cheese Roll Paratha</h4>
+                            <p class="menu-desc">Zinger roll with extra cheese</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 450</span>
+                                <button class="order-btn" onclick="orderItem('Zinger Cheese Roll Paratha', '450')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/special-roll.jpg" alt="Special Roll">
+                            <div class="menu-badge">Special</div>
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Special Roll Paratha</h4>
+                            <p class="menu-desc">Chef's special roll creation</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 500</span>
+                                <button class="order-btn" onclick="orderItem('Special Roll Paratha', '500')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shawarma -->
+            <div class="menu-category">
+                <div class="category-header">
+                    <h3 class="category-title"><i class="fas fa-drumstick-bite"></i> Shawarma</h3>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/chicken-shawarma.jpg" alt="Chicken Shawarma">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Chicken Shawarma</h4>
+                            <p class="menu-desc">Classic Middle Eastern wrap</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 200</span>
+                                <button class="order-btn" onclick="orderItem('Chicken Shawarma', '200')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/chicken-cheese-shawarma.jpg" alt="Chicken Cheese Shawarma">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Chicken Cheese Shawarma</h4>
+                            <p class="menu-desc">Shawarma with melted cheese</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 250</span>
+                                <button class="order-btn" onclick="orderItem('Chicken Cheese Shawarma', '250')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/zinger-shawarma.jpg" alt="Zinger Shawarma">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Zinger Shawarma</h4>
+                            <p class="menu-desc">Crispy zinger shawarma style</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 300</span>
+                                <button class="order-btn" onclick="orderItem('Zinger Shawarma', '300')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/zinger-cheese-shawarma.jpg" alt="Zinger Cheese Shawarma">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Zinger Cheese Shawarma</h4>
+                            <p class="menu-desc">Zinger shawarma with cheese</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 350</span>
+                                <button class="order-btn" onclick="orderItem('Zinger Cheese Shawarma', '350')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/shawarma-platter.jpg" alt="Shawarma Platter">
+                            <div class="menu-badge">Popular</div>
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Shawarma Platter</h4>
+                            <p class="menu-desc">Complete shawarma meal</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 450</span>
+                                <button class="order-btn" onclick="orderItem('Shawarma Platter', '450')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fries -->
+            <div class="menu-category">
+                <div class="category-header">
+                    <h3 class="category-title"><i class="fas fa-bowl-food"></i> Frie's</h3>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/loaded-fries.jpg" alt="Loaded Fries">
+                            <div class="menu-badge signature">Loaded</div>
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Loaded Fries</h4>
+                            <p class="menu-desc">Fries loaded with toppings</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 500</span>
+                                <button class="order-btn" onclick="orderItem('Loaded Fries', '500')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/plain-fries.jpg" alt="Plain Fries">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Plain Fries</h4>
+                            <p class="menu-desc">Classic crispy fries</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 250</span>
+                                <button class="order-btn" onclick="orderItem('Plain Fries', '250')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/masala-fries.jpg" alt="Masala Fries">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Masala Fries</h4>
+                            <p class="menu-desc">Spicy masala seasoned fries</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 270</span>
+                                <button class="order-btn" onclick="orderItem('Masala Fries', '270')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/garlic-mayo-fries.jpg" alt="Garlic Mayo Fries">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Garlic Mayo Fries</h4>
+                            <p class="menu-desc">Fries with creamy garlic mayo</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 300</span>
+                                <button class="order-btn" onclick="orderItem('Garlic Mayo Fries', '300')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Wings -->
+            <div class="menu-category">
+                <div class="category-header">
+                    <h3 class="category-title"><i class="fas fa-chicken"></i> Wing's</h3>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/crispy-wings.jpg" alt="Crispy Wings">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Crispy Wings</h4>
+                            <p class="menu-desc">Golden crispy chicken wings</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 350</span>
+                                <button class="order-btn" onclick="orderItem('Crispy Wings', '350')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/honey-mustard-wings.jpg" alt="Honey Mustard Wings">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Honey Mustard Wings</h4>
+                            <p class="menu-desc">Sweet and tangy wings</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 400</span>
+                                <button class="order-btn" onclick="orderItem('Honey Mustard Wings', '400')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/hot-wings.jpg" alt="Hot Wings">
+                            <div class="menu-badge hot">Hot</div>
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Hot Wings</h4>
+                            <p class="menu-desc">Spicy hot chicken wings</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 400</span>
+                                <button class="order-btn" onclick="orderItem('Hot Wings', '400')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="images/nuggets.jpg" alt="Nuggets">
+                        </div>
+                        <div class="menu-content">
+                            <h4 class="menu-title">Nuggets</h4>
+                            <p class="menu-desc">Tender chicken nuggets</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">PKR 350</span>
+                                <button class="order-btn" onclick="orderItem('Nuggets', '350')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deals Section -->
+    <section id="deals" class="deals-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge light">Hot Deals</span>
+                <h2 class="section-title">Special Combo Deals</h2>
+                <p class="section-subtitle">Save more with our exclusive combo packages</p>
+            </div>
+
+            <div class="deals-grid">
+                <!-- Deal 1 -->
+                <div class="deal-card">
+                    <div class="deal-ribbon">Deal 1</div>
+                    <div class="deal-image">
+                        <img src="images/deal-1.jpg" alt="Deal 1 - Zinger Special">
+                    </div>
+                    <div class="deal-content">
+                        <h3 class="deal-title">Zinger Special</h3>
+                        <ul class="deal-list">
+                            <li>1 Zinger Burger</li>
+                            <li>1 Fries</li>
+                            <li>1 Cold Drink 350ml</li>
+                        </ul>
+                        <div class="deal-footer">
+                            <div class="deal-pricing">
+                                <span class="original-price">PKR 950</span>
+                                <span class="deal-price">PKR 700</span>
+                                <span class="save-badge">Save 26%</span>
+                            </div>
+                            <button class="deal-order-btn" onclick="orderDeal('Deal 1 - Zinger Special', '700')">
+                                <i class="fab fa-whatsapp"></i> Order Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 2 -->
+                <div class="deal-card">
+                    <div class="deal-ribbon">Deal 2</div>
+                    <div class="deal-image">
+                        <img src="images/deal-2.jpg" alt="Deal 2 - Beef Smash Combo">
+                    </div>
+                    <div class="deal-content">
+                        <h3 class="deal-title">Beef Smash Combo</h3>
+                        <ul class="deal-list">
+                            <li>1 Beef Smash Double Patty</li>
+                            <li>1 Plain Fries</li>
+                            <li>1 Cold Drink 350ml</li>
+                        </ul>
+                        <div class="deal-footer">
+                            <div class="deal-pricing">
+                                <span class="original-price">PKR 1200</span>
+                                <span class="deal-price">PKR 1000</span>
+                                <span class="save-badge">Save 17%</span>
+                            </div>
+                            <button class="deal-order-btn" onclick="orderDeal('Deal 2 - Beef Smash Combo', '1000')">
+                                <i class="fab fa-whatsapp"></i> Order Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 3 -->
+                <div class="deal-card featured">
+                    <div class="deal-ribbon featured">Deal 3 <span>Popular</span></div>
+                    <div class="deal-image">
+                        <img src="images/deal-3.jpg" alt="Deal 3 - Family Feast 1">
+                    </div>
+                    <div class="deal-content">
+                        <h3 class="deal-title">Family Feast 1</h3>
+                        <ul class="deal-list">
+                            <li>2 Zinger Burger</li>
+                            <li>1 Plain Fries</li>
+                            <li>2 Cold Drink 350ml</li>
+                            <li>4 Wings / Nuggets</li>
+                        </ul>
+                        <div class="deal-footer">
+                            <div class="deal-pricing">
+                                <span class="original-price">PKR 2000</span>
+                                <span class="deal-price">PKR 1500</span>
+                                <span class="save-badge">Save 25%</span>
+                            </div>
+                            <button class="deal-order-btn" onclick="orderDeal('Deal 3 - Family Feast 1', '1500')">
+                                <i class="fab fa-whatsapp"></i> Order Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 4 -->
+                <div class="deal-card featured">
+                    <div class="deal-ribbon featured">Deal 4 <span>Best Value</span></div>
+                    <div class="deal-image">
+                        <img src="images/deal-4.jpg" alt="Deal 4 - Family Feast 2">
+                    </div>
+                    <div class="deal-content">
+                        <h3 class="deal-title">Family Feast 2</h3>
+                        <ul class="deal-list">
+                            <li>1 Zinger Burger</li>
+                            <li>1 Beef Smash Double Patty</li>
+                            <li>1 Plain Fries</li>
+                            <li>2 Cold Drink 350ml</li>
+                            <li>4 Wings / Nuggets</li>
+                        </ul>
+                        <div class="deal-footer">
+                            <div class="deal-pricing">
+                                <span class="original-price">PKR 2350</span>
+                                <span class="deal-price">PKR 1750</span>
+                                <span class="save-badge">Save 26%</span>
+                            </div>
+                            <button class="deal-order-btn" onclick="orderDeal('Deal 4 - Family Feast 2', '1750')">
+                                <i class="fab fa-whatsapp"></i> Order Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 5 -->
+                <div class="deal-card">
+                    <div class="deal-ribbon">Deal 5</div>
+                    <div class="deal-image">
+                        <img src="images/deal-5.jpg" alt="Deal 5 - Party Pack 1">
+                    </div>
+                    <div class="deal-content">
+                        <h3 class="deal-title">Party Pack 1</h3>
+                        <ul class="deal-list">
+                            <li>2 Shawarma</li>
+                            <li>2 Roll Paratha</li>
+                            <li>1 Chicken</li>
+                            <li>6 Wings / Nuggets</li>
+                            <li>1 Cold Drink 1.5 Ltr</li>
+                        </ul>
+                        <div class="deal-footer">
+                            <div class="deal-pricing">
+                                <span class="original-price">PKR 2400</span>
+                                <span class="deal-price">PKR 1800</span>
+                                <span class="save-badge">Save 25%</span>
+                            </div>
+                            <button class="deal-order-btn" onclick="orderDeal('Deal 5 - Party Pack 1', '1800')">
+                                <i class="fab fa-whatsapp"></i> Order Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 6 -->
+                <div class="deal-card">
+                    <div class="deal-ribbon">Deal 6</div>
+                    <div class="deal-image">
+                        <img src="images/deal-6.jpg" alt="Deal 6 - Party Pack 2">
+                    </div>
+                    <div class="deal-content">
+                        <h3 class="deal-title">Party Pack 2</h3>
+                        <ul class="deal-list">
+                            <li>2 Zinger Burger</li>
+                            <li>2 Chicken Patty Burger</li>
+                            <li>1 Shawarma</li>
+                            <li>6 Wings / Nuggets</li>
+                            <li>1 Cold Drink 1.5 Ltr</li>
+                        </ul>
+                        <div class="deal-footer">
+                            <div class="deal-pricing">
+                                <span class="original-price">PKR 2650</span>
+                                <span class="deal-price">PKR 2000</span>
+                                <span class="save-badge">Save 25%</span>
+                            </div>
+                            <button class="deal-order-btn" onclick="orderDeal('Deal 6 - Party Pack 2', '2000')">
+                                <i class="fab fa-whatsapp"></i> Order Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-subtitle">Join hundreds of satisfied customers in Islamabad</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Best burgers in Islamabad! The Zinger Burger is absolutely delicious and the
+                        portion sizes are generous. Highly recommend!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">A</div>
+                        <div class="reviewer-info">
+                            <h4>Ahmed Khan</h4>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"The Beef Smash burgers are amazing! Fresh ingredients and great taste. The
+                        deals are super affordable too."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">S</div>
+                        <div class="reviewer-info">
+                            <h4>Sara Ali</h4>
+                            <span>Food Blogger</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Excellent food quality and fast delivery! The loaded fries are a must-try.
+                        Great value for money with their combo deals."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">M</div>
+                        <div class="reviewer-info">
+                            <h4>Muhammad Bilal</h4>
+                            <span>Happy Customer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"The shawarma platter is incredible! Perfectly seasoned and wrapped. The
+                        honey mustard wings are finger-licking good."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">F</div>
+                        <div class="reviewer-info">
+                            <h4>Fatima Hassan</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Deal 3 is perfect for family gatherings! Everything was fresh and hot. The
+                        chicken roll paratha is my new favorite."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">U</div>
+                        <div class="reviewer-info">
+                            <h4>Usman Tariq</h4>
+                            <span>Loyal Customer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Outstanding taste and quality! The crispy wings are so crunchy and
+                        flavorful. Best fast food spot in the area."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">Z</div>
+                        <div class="reviewer-info">
+                            <h4>Zainab Malik</h4>
+                            <span>Food Enthusiast</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Get In Touch</span>
+                <h2 class="section-title">Visit Us Today</h2>
+                <p class="section-subtitle">Find us in the heart of Islamabad</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Main Muhamadi Street<br>Near Muhammadi Chowk H/13<br>Islamabad, Pakistan</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>WhatsApp Order</h4>
+                            <p><a
+                                    href="https://wa.me/923705546315?text=Hi!%20I%20want%20to%20place%20an%20order">0370-5546315</a>
+                            </p>
+                            <small>Click to order directly on WhatsApp</small>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Working Hours</h4>
+                            <p>Daily: 12:00 PM - 12:00 AM</p>
+                            <small>Open 7 days a week</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <iframe src="https://maps.google.com/maps?q=33.638433,72.976414&hl=en&z=14&output=embed"
+                        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo">
+                            <span class="burger-icon">🍔</span>
+                            <span class="brand-name">The Foodie Spot</span>
+                        </div>
+                        <p>Crafting delicious moments, one bite at a time. Your favorite fast food destination in
+                            Islamabad.</p>
+                        <div class="social-links">
+                            <a href="https://wa.me/923705546315" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#deals">Deals</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> H/13, Islamabad</li>
+                        <li><i class="fab fa-whatsapp"></i> 0370-5546315</li>
+                        <li><i class="fas fa-clock"></i> 12 PM - 12 AM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Foodie Spot. All rights reserved. | Designed with ❤️ for food lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
